@@ -1,6 +1,6 @@
-# Figma → Flutter (minimal)
+# Figma → Flutter 
 
-Простой Flutter-проект, сгенерированный для демонстрации переноса экранов из Figma.
+Простой Flutter-проект, для демонстрации переноса экранов из Figma.
 
 Требования:
 - Установленный Flutter SDK (Windows)
